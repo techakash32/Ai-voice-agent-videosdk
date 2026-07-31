@@ -1,0 +1,9 @@
+PyJWT
+videosdk-agents[google]
+
+videosdk-agents
+videosdk-plugins-google
+python-dotenv
+mcp<2.0.0
+
+videosdk-agents[openai,groq,silero]
